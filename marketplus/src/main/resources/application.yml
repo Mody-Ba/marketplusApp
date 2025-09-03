@@ -1,0 +1,22 @@
+server:
+  port: 8080
+
+spring:
+  datasource:
+    url: jdbc:mysql://localhost:3306/marketplus?useSSL=false&allowPublicKeyRetrieval=true&serverTimezone=UTC&createDatabaseIfNotExist=true
+    username: root
+    password: '' # mets ton mot de passe
+  jpa:
+    hibernate:
+      ddl-auto: update   # en dev ; remplacer en prod
+    properties:
+      hibernate:
+        format_sql: true
+
+app:
+  upload-dir: ./uploads
+
+logging:
+  level:
+    org.hibernate.SQL: debug
+
